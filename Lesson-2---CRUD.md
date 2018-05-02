@@ -1,5 +1,3 @@
-# Learn Ruby On Rails
-
 ## Lesson 2 - CRUD generation
 
 **Objectives**
