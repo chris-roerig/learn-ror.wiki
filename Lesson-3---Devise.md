@@ -79,7 +79,7 @@ unlocks
 
 Since we want to alter the way the Login form looks, lets edit its view file
 
-Open `app/views/devise/sessions/new_sessions.html.erb`
+Open `app/views/devise/sessions/new.html.erb`
 
 Change "Sign In" to "Login" and then save. Now the next time you visit the login page you will see the modification. All Devise views can be altered like this but take note to the `resource` and `resource_name` methods being called. Those are Devise methods that specify the name of the model being used (such as User). 
 
@@ -108,6 +108,8 @@ Next we need to generate a registrations controller that will override the one D
 ```
  rails g devise:controllers users -c=registrations
  ```
+
+**NOTE** You can specify the controllers to create by passing them to the `-c` option. This will prevent Devise from generating all controllers (which you probably don't need).
 
 When overriding a Devise controller, you must explicitly tell Rails to use the new controller. Do this by updating `config/routes.rb`
 
